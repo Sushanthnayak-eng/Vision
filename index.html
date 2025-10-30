@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Death Star Mission</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <img src="assets/deathstar.png" alt="Death Star Logo" class="logo">
+    <h1>💥 Death Star Mission Simulator 💥</h1>
+  </header>
+
+  <main>
+    <section class="input-section">
+      <h2>Enter Graph Data</h2>
+      <label for="n">Number of Systems (N):</label>
+      <input type="number" id="n" min="2" placeholder="e.g. 6">
+
+      <label for="m">Number of Dependencies (M):</label>
+      <input type="number" id="m" min="1" placeholder="e.g. 7">
+
+      <label for="edges">Enter Dependencies (u v per line):</label>
+      <textarea id="edges" rows="6" placeholder="1 2\n1 3\n2 4\n3 4\n4 5\n4 6\n5 6"></textarea>
+
+      <button id="simulateBtn">Simulate Attack</button>
+    </section>
+
+    <section id="output-section">
+      <h2>Result</h2>
+      <p id="result-text">Enter input above and click Simulate Attack 🚀</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by <strong>Sushanth</strong> | <a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">GitHub Repo</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
